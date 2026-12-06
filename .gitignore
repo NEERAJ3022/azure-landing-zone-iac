@@ -1,0 +1,31 @@
+# Terraform state and local cache
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Real variable files with secrets (use *.tfvars.example instead)
+*.tfvars
+!*.tfvars.example
+*.bicepparam
+!*.bicepparam.example
+backend.tf
+!backend.tf.example
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

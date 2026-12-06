@@ -1,0 +1,12 @@
+tenant_id             = "00000000-0000-0000-0000-000000000000"
+india_location        = "centralindia"
+usa_location          = "eastus2"
+monthly_budget_amount = 10000
+budget_alert_emails   = ["devops-alerts@example.com"]
+
+common_tags = {
+  Environment = "prod"
+  Owner       = "Platform-DevSecOps"
+  CostCenter  = "CC-1001"
+  ManagedBy   = "Terraform"
+}

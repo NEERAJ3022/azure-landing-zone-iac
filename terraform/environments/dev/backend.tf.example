@@ -1,0 +1,8 @@
+terraform {
+  backend "azurerm" {
+    resource_group_name  = "rg-tfstate-mgmt-ind-nonprod"
+    storage_account_name = "sttfstatemgmtindnonprod"
+    container_name       = "tfstate"
+    key                  = "landing-zone-dev.tfstate"
+  }
+}

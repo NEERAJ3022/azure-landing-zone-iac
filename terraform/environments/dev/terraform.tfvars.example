@@ -1,0 +1,9 @@
+tenant_id = "00000000-0000-0000-0000-000000000000"
+location  = "centralindia"
+
+common_tags = {
+  Environment = "dev"
+  Owner       = "Platform-DevSecOps"
+  CostCenter  = "CC-1002"
+  ManagedBy   = "Terraform"
+}
